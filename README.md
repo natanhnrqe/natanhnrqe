@@ -191,15 +191,13 @@ An application for vocal analysis and musical learning, transforming voice recor
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=natanhnrqe&theme=github_dark" />
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=natanhnrqe&bg_color=1E1F22&title_color=B39DDB&text_color=A9B7C6&icon_color=B39DDB&hide_border=true&show_icons=true&card_width=300" />
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=natanhnrqe&theme=github_dark" />
+<img width="41%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=natanhnrqe&bg_color=1E1F22&title_color=B39DDB&text_color=A9B7C6&hide_border=true&layout=compact&langs_count=6&card_width=310" />
 
 <br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=natanhnrqe&theme=dark&hide_border=true&background=1E1F22&ring=B39DDB&fire=CF8E6D&currStreakLabel=56A8F5&sideLabels=A9B7C6&dates=7A9E7E" />
-
-</div>
 
 <p align="left">
   <img src="assets/05-contact.svg" width="100%" />
